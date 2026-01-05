@@ -1,0 +1,7 @@
+{
+  "name": "YAHYA AI ",
+  "description": "A comprehensive AI suite featuring intelligent chat, computer vision analysis, and lifelike text-to-speech synthesis using Google Gemini models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
